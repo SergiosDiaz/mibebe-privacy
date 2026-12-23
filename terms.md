@@ -1,6 +1,6 @@
 # Términos de Uso / Terms of Use
 
-**Última actualización / Last updated:** 3 de agosto de 2026
+**Última actualización / Last updated:** 23 de diciembre de 2026
 
 ---
 
@@ -16,7 +16,7 @@ MiBebé es una aplicación para que padres y tutores registren y consulten infor
 
 ### 3. Cuenta de usuario
 
-- Debes iniciar sesión con Google o Apple Sign-In.
+- Para usar la App, inicia sesión con Apple, con Google o con correo y contraseña. También puedes unirte a una familia con su código QR, sin crear una cuenta.
 - Eres responsable de la actividad realizada con tu cuenta.
 - Debes tener al menos 18 años o la mayoría de edad en tu jurisdicción, o usar la App bajo la supervisión de un adulto responsable.
 
@@ -80,7 +80,7 @@ MiBebé is an app for parents and guardians to log and review baby information (
 
 ### 3. User account
 
-- You must sign in with Google or Apple Sign-In.
+- To use the App, sign in with Apple, Google, or an email and password. You can also join a family with its QR code, without creating an account.
 - You are responsible for activity under your account.
 - You must be at least 18 years old or the age of majority in your jurisdiction, or use the App under the supervision of a responsible adult.
 
