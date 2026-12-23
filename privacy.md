@@ -85,7 +85,7 @@ Para ejercer cualquiera de estos derechos, contacta con nosotros en: **sergiodz.
 
 ### 8. Retención de datos
 
-Conservamos tus datos mientras mantengas una cuenta activa en la App. Si eliminas tu cuenta, tus datos serán eliminados de nuestros servidores en un plazo máximo de **30 días**.
+Conservamos tus datos mientras mantengas una cuenta activa en la App. Si eliminas tu cuenta, tus datos serán eliminados de nuestros servidores en un plazo máximo de **30 días**. Consulta [cómo eliminarla y qué se borra](delete-account.md#es).
 
 ### 9. Menores de edad
 
@@ -182,7 +182,7 @@ To exercise any of these rights, contact us at: **sergiodz.r@gmail.com**
 
 ### 8. Data retention
 
-We keep your data while you maintain an active account in the App. If you delete your account, your data will be removed from our servers within a maximum of **30 days**.
+We keep your data while you maintain an active account in the App. If you delete your account, your data will be removed from our servers within a maximum of **30 days**. See [how to delete it and what is deleted](delete-account.md#en).
 
 ### 9. Children
 
